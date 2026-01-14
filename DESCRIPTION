@@ -19,7 +19,7 @@ Description: Contains four main functions (i.e., four pieces of furniture):
     are also available.
 Depends: R (>= 2.10)
 Imports: knitr, dplyr (>= 0.8.0)
-Suggests: magrittr, rmarkdown, testthat
+Suggests: magrittr, rmarkdown, testthat, tibble
 LazyData: true
 VignetteBuilder: knitr
 Encoding: UTF-8
